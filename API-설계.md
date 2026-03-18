@@ -1,5 +1,5 @@
 ## 데이터 흐름
-![dataFlowSequenceDiagram.drawio.svg](uploads/8705a751c1bb635de252d101a44686d1/dataFlowSequenceDiagram.drawio.svg)
+![dataFlowSequenceDiagram drawio](https://github.com/user-attachments/assets/4b0f0aec-e9e5-4303-b9ee-ba240754d2c5)
 ## 주요 API 엔드포인트
 ### 사용자 관리
 - GET /api/user - 사용자 목록 조회
