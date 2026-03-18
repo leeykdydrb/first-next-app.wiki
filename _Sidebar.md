@@ -1,9 +1,10 @@
 ### HOME
 
-- [시작하기]
+- 시작하기
   - [개발 환경 설정](https://github.com/leeykdydrb/first-next-app/wiki/개발-환경-설정)
-  - [데이터베이스 설정](home/시작하기/데이터베이스-설정)
-  - [로컬 실행 가이드](home/시작하기/로컬-실행-가이드)
+  - [데이터베이스 설정]((https://github.com/leeykdydrb/first-next-app/wiki/데이터베이스-설정)
+  - [로컬 실행 가이드](https://github.com/leeykdydrb/first-next-app/wiki/로컬-실행-가이드)
+  - [[로컬 실행 가이드|로컬-실행-가이드]]
 - [아키텍처](home/아키텍처)
   - [시스템 구조](home/아키텍처/시스템-구조)
   - [데이터베이스 설계](home/아키텍처/데이터베이스-설계)
